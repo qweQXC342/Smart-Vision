@@ -1,0 +1,30 @@
+:root {
+  /* Colors */
+  --sv-blue: #2563eb;
+  --sv-blue-hover: #1d4ed8;
+  --sv-cyan: #22b8e6;
+  --sv-ink: #172033;
+  --sv-muted: #64748b;
+  --sv-border: #dce5f0;
+  --sv-bg: #f5f8fc;
+  --sv-surface: #ffffff;
+  --sv-info-bg: #f0f7ff;
+  --sv-info-text: #31547f;
+  --sv-success: #15803d;
+  --sv-success-bg: #dcfce7;
+  --sv-error: #b91c1c;
+  --sv-error-bg: #fef2f2;
+  --sv-focus: #93c5fd;
+  /* Spacing: 4px base */
+  --sv-space-1: 4px; --sv-space-2: 8px; --sv-space-3: 12px;
+  --sv-space-4: 16px; --sv-space-6: 24px; --sv-space-8: 32px;
+  --sv-space-12: 48px; --sv-space-16: 64px;
+  /* Radius and shadow */
+  --sv-radius-sm: 10px; --sv-radius-md: 14px; --sv-radius-lg: 18px; --sv-radius-xl: 22px;
+  --sv-shadow-card: 0 18px 55px rgb(24 54 91 / 5%);
+  /* Typography */
+  --sv-font: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --sv-text-xs: 11px; --sv-text-sm: 13px; --sv-text-md: 14px;
+  --sv-text-body: 16px; --sv-text-h2: 20px; --sv-text-h1: 58px;
+  --sv-content-width: 760px;
+}

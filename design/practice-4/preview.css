@@ -1,0 +1,4 @@
+/* Дополнительная раскладка витрины компонентов; базовые значения — в tokens.css. */
+.preview-page{max-width:980px;margin:32px auto;padding:0 18px}
+.preview-section{margin:18px 0;padding:22px;border:1px solid var(--sv-border);border-radius:16px;background:var(--sv-surface)}
+.preview-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
