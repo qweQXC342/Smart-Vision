@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Smart Vision — демонстрационный интерфейс распознавания объектов по фотографии.">
+  <title>Smart Vision — распознавание по фото</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Smart Vision — главная">
+      <span class="brand-mark">◎</span><span>Smart <b>Vision</b></span>
+    </a>
+    <span class="top-note">Узнавайте окружающий мир</span>
+  </header>
+
+  <main class="main">
+    <section class="intro">
+      <div class="eyebrow"><span class="spark"></span> ИНТЕЛЛЕКТУАЛЬНОЕ РАСПОЗНАВАНИЕ</div>
+      <h1>Узнай, что<br><span>на фотографии</span></h1>
+      <p class="lead">Загрузите изображение — Smart Vision поможет определить объект и расскажет о нём самое важное.</p>
+    </section>
+
+    <section class="workspace" aria-label="Распознавание изображения">
+      <div id="dropzone" class="dropzone">
+        <input id="fileInput" type="file" accept="image/png,image/jpeg,image/webp" hidden>
+        <div class="upload-icon" aria-hidden="true">
+          <svg viewBox="0 0 48 48"><rect x="6" y="9" width="36" height="30" rx="7"/><circle cx="18" cy="19" r="3.5"/><path d="m9 34 10-10 7 7 5-5 8 8"/></svg>
+        </div>
+        <h2>Загрузите фотографию</h2>
+        <p>Перетащите файл в эту область или выберите его на устройстве</p>
+        <button id="chooseBtn" class="button secondary" type="button">Выбрать фотографию</button>
+        <span class="formats">Поддерживаются JPG, PNG и WEBP</span>
+      </div>
+
+      <div id="previewPanel" class="preview-panel hidden">
+        <div class="preview-heading"><div><span class="section-kicker">ВАШЕ ИЗОБРАЖЕНИЕ</span><h2>Проверьте фотографию</h2></div><button id="removeBtn" class="text-button" type="button">Заменить</button></div>
+        <img id="preview" alt="Предварительный просмотр выбранной фотографии">
+        <div class="file-meta"><span class="file-dot"></span><span id="fileName"></span></div>
+        <button id="recognizeBtn" class="button primary" type="button">Распознать <span aria-hidden="true">→</span></button>
+      </div>
+
+      <div id="loadingPanel" class="loading-panel hidden" aria-live="polite">
+        <div class="loader"></div><h2>Изучаем изображение</h2>
+        <p>Анализируем фотографию и готовим описание объекта…</p>
+      </div>
+
+      <div id="resultPanel" class="result-panel hidden" aria-live="polite">
+        <div class="result-top"><span class="result-label"><span class="check">✓</span> ДЕМО-РЕЗУЛЬТАТ</span><button id="againBtn" class="text-button" type="button">Новое фото ↗</button></div>
+        <div class="result-content"><img id="resultImage" alt="Распознанное изображение"><div><span class="section-kicker">ВОЗМОЖНО, ЭТО</span><h2 id="resultTitle">Зелёное растение</h2><p id="resultDescription">Демонстрационное описание объекта. В рабочей версии название и описание должны поступать от модели через серверный API.</p></div></div>
+        <div class="notice"><span>ⓘ</span><p>Это пример отображения результата. Настоящее распознавание и подключение DeepSeek API в данном прототипе не настроены.</p></div>
+        <button id="newImageBtn" class="button primary" type="button">Распознать другое фото <span aria-hidden="true">→</span></button>
+      </div>
+      <p id="error" class="error hidden" role="alert"></p>
+    </section>
+
+    <section class="steps">
+      <div><span class="step-number">01</span><b>Загрузите</b><p>Выберите фото объекта</p></div>
+      <div><span class="step-number">02</span><b>Распознайте</b><p>Запустите анализ изображения</p></div>
+      <div><span class="step-number">03</span><b>Узнайте</b><p>Изучите краткое описание</p></div>
+    </section>
+    <p class="disclaimer">Smart Vision может ошибаться. Не используйте результаты для медицинских решений или оценки безопасности объектов.</p>
+  </main>
+  <footer><span>© Smart Vision</span><span>Умный объектив для окружающего мира</span></footer>
+  <script src="app.js"></script>
+</body>
+</html>
